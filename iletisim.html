@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İletişim — Katana Software</title>
+<meta name="description" content="Katana Software ile iletişime geçin: WhatsApp, telefon, Instagram ve e-posta. Teklif formunu doldurun.">
+<meta name="theme-color" content="#08090B">
+<meta property="og:title" content="İletişim — Katana Software">
+<meta property="og:description" content="Katana Software ile iletişime geçin: WhatsApp, telefon, Instagram ve e-posta. Teklif formunu doldurun.">
+<meta property="og:url" content="https://katanasoftware.com.tr/iletisim.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://katanasoftware.com.tr/iletisim.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="wipe cover" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 50 L48 12" stroke="#08090B" stroke-width="5" stroke-linecap="round"/><path d="M18 38 L28 48" stroke="#08090B" stroke-width="5" stroke-linecap="round"/></svg></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Katana Software ana sayfa">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#121317" stroke="rgba(255,255,255,.12)"/><path d="M14 50 L48 12" stroke="#FAF8F3" stroke-width="5" stroke-linecap="round"/><path d="M18 38 L28 48" stroke="#CDF22B" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>KATANA<small>SOFTWARE</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Ana menü">
+      <a href="hizmetler.html">Hizmetler</a>
+      <a href="surec.html">Süreç</a>
+      <a href="projeler.html">Projeler</a>
+      <a href="iletisim.html" class="active" aria-current="page">İletişim</a>
+      <a class="btn btn-primary" href="iletisim.html">Teklif al</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="index.html">Ana sayfa</a>
+  <a href="hizmetler.html">Hizmetler</a>
+  <a href="surec.html">Süreç</a>
+  <a href="projeler.html">Projeler</a>
+  <a href="iletisim.html" class="active" aria-current="page">İletişim</a>
+  <a class="btn btn-primary" href="https://wa.me/905010531693?text=Merhaba%20Katana%2C%20web%20sitesi%20i%C3%A7in%20teklif%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan teklif al</a>
+</div>
+
+<main id="top">
+  <section class="page-hero" id="hero">
+    <canvas id="blade" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="crumbs fade-in" style="--d:.05s"><a href="index.html">Ana sayfa</a><b>/</b><span>İletişim</span></div>
+      <h1 id="h1">İşletmenizi internete <em>taşıyalım.</em></h1>
+      <p class="lead fade-in" style="--d:.6s">Formu doldurun, mesajınız WhatsApp'ta hazır açılsın. Ya da aşağıdaki kanallardan doğrudan ulaşın.</p>
+    </div>
+    <button class="pause" id="pauseBtn" aria-pressed="false" aria-label="Arka plan animasyonunu durdur">
+      <svg viewBox="0 0 24 24" fill="currentColor" id="pauseIcon"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      <span id="pauseTxt">DURDUR</span>
+    </button>
+  </section>
+
+  <section class="contact lime" data-hide-fab style="text-align:left">
+    <div class="wrap">
+      <span class="eyebrow">Teklif formu</span>
+      <h2 style="margin:16px 0 0;max-width:16ch;font-size:clamp(34px,4.4vw,58px)">Bize işinizi anlatın.</h2>
+      <div class="contact-grid">
+        <form class="form" id="teklifForm">
+          <h3>Teklif isteyin</h3>
+          <div class="row">
+            <label>Adınız<input name="ad" required autocomplete="name" placeholder="Ad Soyad"></label>
+            <label>Firma / işletme adı<input name="isletme" required placeholder="Örn. Atlas Mühendislik"></label>
+          </div>
+          <label>Neye ihtiyacınız var?<select name="ihtiyac"><option>Kurumsal tanıtım sitesi</option><option>QR menü</option><option>Admin paneli</option><option>İşletmeye özel yazılım</option><option>Menü / masa kartı tasarımı</option><option>Domain &amp; hosting</option><option>Henüz emin değilim</option></select></label>
+          <label>Mesajınız<textarea name="mesaj" placeholder="Kısaca anlatın: firmanız, sektörünüz, istediğiniz sayfalar ve özellikler..."></textarea></label>
+          <button class="btn btn-primary" type="submit">WhatsApp'ta gönder <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+      <div class="side">
+        <a class="channel" href="https://wa.me/905010531693" target="_blank" rel="noopener">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i>
+          <div><small>WhatsApp</small><strong>0501 053 16 93</strong></div>
+        </a>
+        <a class="channel" href="https://instagram.com/katanasoftware" target="_blank" rel="noopener">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></i>
+          <div><small>Instagram</small><strong>@katanasoftware</strong></div>
+        </a>
+        <a class="channel" href="mailto:info@katanasoftware.com.tr">
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i>
+          <div><small>E-posta</small><strong>info@katanasoftware.com.tr</strong></div>
+        </a>
+      </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Ana sayfa">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#121317" stroke="rgba(255,255,255,.12)"/><path d="M14 50 L48 12" stroke="#FAF8F3" stroke-width="5" stroke-linecap="round"/><path d="M18 38 L28 48" stroke="#CDF22B" stroke-width="5" stroke-linecap="round"/></svg>
+      <span>KATANA<small>SOFTWARE</small></span>
+    </a>
+    <nav aria-label="Alt menü"><a href="index.html">Ana sayfa</a><a href="hizmetler.html">Hizmetler</a><a href="surec.html">Süreç</a><a href="projeler.html">Projeler</a><a href="iletisim.html">İletişim</a><a href="https://instagram.com/katanasoftware" target="_blank" rel="noopener">Instagram</a></nav>
+    <span>© <span id="yr">2026</span> Katana Software · katanasoftware.com.tr</span>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/905010531693?text=Merhaba%20Katana%2C%20web%20sitesi%20i%C3%A7in%20teklif%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan teklif al">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+  Teklif al
+</a>
+<script src="assets/main.js"></script>
+</body>
+</html>
