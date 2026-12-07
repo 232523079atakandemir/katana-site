@@ -143,7 +143,7 @@
   if (document.getElementById('blade')) {
   /* --- hero blade canvas --- */
   const cv = document.getElementById('blade'), ctx = cv.getContext('2d'), hero = document.getElementById('hero');
-  let W=0, H=0, pts=[], slashes=[], mouse={x:-999,y:-999}, running=!reduce, raf=0, nextSlash=performance.now()+900;
+  let W=0, H=0, pts=[], slashes=[], mouse={x:-999,y:-999}, running=!reduce, raf=0, nextSlash=performance.now()+5000;
   const SLASH_MS = 300, FADE_MS = 1100;
 
   function resize(){
