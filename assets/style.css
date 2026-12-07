@@ -455,6 +455,11 @@ footer nav a:hover{color:var(--ink)}
 }
 
 /* ===== multi-page additions ===== */
+.logo img{height:46px;width:auto;display:block;transition:filter .3s,transform .3s var(--ease)}
+.logo:hover img{filter:drop-shadow(0 0 10px rgba(205,242,43,.35));transform:translateX(2px)}
+footer .logo img{height:34px}
+@media (max-width:1080px){.logo img{height:34px}}
+@media (max-width:600px){.logo img{height:28px}footer .logo img{height:28px}}
 .nav-links a.active{color:var(--ink)}
 .nav-links a.active::after{transform:scaleX(1)}
 .mobile-menu a.active{color:var(--accent)}
