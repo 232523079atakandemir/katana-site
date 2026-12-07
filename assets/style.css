@@ -533,16 +533,18 @@ footer .logo img{height:34px}
 .side .channel{background:var(--paper-ink);color:var(--ink);border-color:transparent;padding:22px}
 .side .channel strong{font-size:17px}
 
-/* page wipe transition */
+/* page wipe transition: lime panel + dark diagonal logo */
 .wipe{position:fixed;inset:0;z-index:100;background:var(--accent);pointer-events:none;display:grid;place-items:center;clip-path:polygon(115% 0,115% 0,100% 100%,100% 100%)}
-.wipe svg{width:72px;height:72px;transition:opacity .25s,transform .5s var(--ease)}
+.wipe img{position:relative;width:min(640px,82vw);height:auto;filter:brightness(0);opacity:0;transform:rotate(-30deg) translateX(-90px);transition:opacity .35s,transform .7s var(--ease)}
 .js .wipe{clip-path:polygon(0 0,115% 0,100% 100%,-15% 100%)}
+.js .wipe img{opacity:1;transform:rotate(-30deg)}
 .wipe.anim{transition:clip-path .62s cubic-bezier(.76,0,.2,1)}
 .wipe.start{clip-path:polygon(0 0,0 0,-15% 100%,-15% 100%)}
+.wipe.start img{opacity:0;transform:rotate(-30deg) translateX(-90px);transition:none}
 .wipe.cover{clip-path:polygon(0 0,115% 0,100% 100%,-15% 100%)}
+.wipe.cover img{opacity:1;transform:rotate(-30deg);transition-delay:.22s}
 .wipe.gone{clip-path:polygon(115% 0,115% 0,100% 100%,100% 100%)}
-.wipe.gone svg{opacity:0;transform:translateX(40px)}
-
+.wipe.gone img{opacity:0;transform:rotate(-30deg) translateX(90px);transition-delay:0s}
 footer .wrap{align-items:flex-start}
 footer nav{flex-wrap:wrap}
 
