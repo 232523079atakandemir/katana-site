@@ -106,7 +106,7 @@
       rows.forEach(x => x.classList.remove('flash'));
       const row = rows[r % rows.length], p = row.querySelector('.price');
       const val = parseInt(p.textContent.replace(/\D/g,''),10);
-      const next = val >= 300 ? Math.max(40, val - 40) : val + 10;
+      const base = +p.dataset.base || (p.dataset.base = val, val); const next = val >= base + 30 ? base : val + 10;
       row.classList.add('flash'); p.textContent = '₺' + next;
       toast.classList.add('on'); setTimeout(() => toast.classList.remove('on'), 1500);
       r++;
