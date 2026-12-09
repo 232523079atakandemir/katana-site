@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tarihi Yeniköy Kahvesi — Menü</title>
+  <meta name="description" content="Tarihi Yeniköy Kahvesi menüsü: çay, közde Türk kahvesi, nargile, tost ve soğuk içecekler. Meram, Konya.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f0d0a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tarihi Yeniköy Kahvesi">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Tarihi Yeniköy Kahvesi — Menü">
+  <meta property="og:description" content="Tarihi Yeniköy Kahvesi menüsü: çay, közde Türk kahvesi, nargile, tost ve soğuk içecekler. Meram, Konya.">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="neon.webp">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('cine');
+  </script>
+  <script src="snapshot.js" defer></script>
+  <script src="main.js" defer></script>
+  
+</head>
+<body>
+  <a class="skip" href="#menu">Menüye geç</a>
+
+  <main>
+    <!-- 1. Giriş: kubbe penceresi -->
+    <section class="dome" id="giris" aria-labelledby="baslik">
+      <div class="dome__stage">
+        <div class="dome__night" aria-hidden="true"></div>
+        <div class="dome__full" aria-hidden="true"><img src="neon.webp" alt="" width="530" height="942"></div>
+        <div class="dome__portal">
+          <img src="neon.webp" width="530" height="942" alt="Tarihi Yeniköy Kahvesi'nin içinde mavi ve sarı yanan neon tabela, altında koltuklar" fetchpriority="high">
+        </div>
+        <svg class="dome__rim" viewBox="222 328 168 136" aria-hidden="true" focusable="false"><path d="M240 461V396C240 357 270 331 306 331S372 357 372 396V461Z"/></svg>
+
+        <div class="dome__shade" aria-hidden="true"></div>
+        <div class="dome__copy">
+          <p class="eyebrow">Hoş geldiniz</p>
+          <h1 id="baslik">Tarihi <em>Yeniköy Kahvesi</em></h1>
+          <p class="dome__tag">Bir hatır meselesi</p>
+          <p class="dome__lead">Közde Türk kahvesi, taze demlenmiş çay ve nargile eşliğinde sohbetin, maçın ve dostluğun adresi.</p>
+          <div class="dome__actions">
+            <a class="btn btn--gold" href="#menu">Menüyü keşfet</a>
+            <a class="btn btn--line" href="tel:+905470073442">Rezervasyon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Bağlantılar -->
+    <section class="hub" id="baglanti" aria-labelledby="hub-baslik">
+      <div class="wrap">
+        <div class="hub__head">
+          <img class="hub__logo" src="logo.png" width="72" height="72" alt="Tarihi Yeniköy Kahvesi logosu">
+          <div>
+            <h2 id="hub-baslik">Bize ulaşın</h2>
+            <p>Yerinizi ayırtın, bizi takip edin, Wi‑Fi ağımıza bağlanın.</p>
+          </div>
+        </div>
+        <ul class="hub__grid" role="list">
+          <li class="hub__song">
+            <a class="tile tile--song tile--photo" href="tel:+905470073442">
+              <span class="tile__badge">Derbi akşamı</span>
+              <svg class="tile__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+              <span class="tile__text"><b>Rezervasyon</b><small>0547 007 34 42 · Maçlar dev ekranda</small></span>
+            </a>
+          </li>
+          <li class="hub__wifi">
+            <button type="button" class="tile tile--wifi" id="wifi" data-wifi="yenikoy1923">
+              <svg class="tile__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.6a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1.2"/></svg>
+              <span class="tile__text"><b>Wi‑Fi şifresini kopyala</b><small id="wifi-status">Tek dokunuşla kopyalanır</small></span>
+            </button>
+          </li>
+          <li>
+            <a class="tile" href="https://share.google/Ym7LJVuSedoEpgg5M" target="_blank" rel="noopener">
+              <svg class="tile__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.8 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z"/></svg>
+              <span class="tile__text"><b>Google'da yorum yap</b></span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="https://www.instagram.com/yenikoykahvesimeram/" target="_blank" rel="noopener">
+              <svg class="tile__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+              <span class="tile__text"><b>Instagram</b></span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="https://share.google/Ym7LJVuSedoEpgg5M" target="_blank" rel="noopener">
+              <svg class="tile__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span class="tile__text"><b>Yol tarifi</b></span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="https://wa.me/905470073442" target="_blank" rel="noopener">
+              <svg class="tile__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2.1-2.1l.8-1-1-2z"/></svg>
+              <span class="tile__text"><b>WhatsApp ile yazın</b></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Menü -->
+    <section class="menu" id="menu" aria-labelledby="menu-baslik" tabindex="-1">
+      <div class="wrap">
+        <header class="menu__head">
+          <p class="eyebrow">Ocaktan, közden, demlikten</p>
+          <h2 id="menu-baslik">Menüyü keşfedin</h2>
+          <p class="menu__lead">Aradığınız lezzeti kolayca bulun; kategorilere dokunarak tüm seçenekleri inceleyin.</p>
+          <div class="ikram">
+            <img src="ikram.webp" width="465" height="225" alt="Bir tabak dilimlenmiş karpuz ve bir kase patlamış mısır" loading="lazy">
+            <div><p class="eyebrow">Haftanın her günü</p><b>İkramlar bizden</b><span>Karpuz ve patlamış mısır, masanıza ikramımızdır.</span></div>
+          </div>
+          <div class="search">
+            <label for="ara" class="search__label">Menüde ara</label>
+            <div class="search__field">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="ara" type="search" placeholder="ör. çay, kahve, nargile" autocomplete="off" enterkeyhint="search" aria-describedby="ara-ipucu ara-sonuc">
+              <button type="button" class="search__clear" id="ara-temizle" aria-label="Aramayı temizle">×</button>
+            </div>
+            <p id="ara-ipucu" class="search__hint">Ürün, açıklama veya kategori adıyla arayın.</p>
+            <p id="ara-sonuc" class="search__result" role="status" aria-live="polite"></p>
+          </div>
+        </header>
+      </div>
+
+      <nav class="chips" aria-label="Menü kategorileri">
+        <div class="chips__track" id="chips"><!--CHIPS:START--><a class="chip" href="#k-caylar" data-target="k-caylar">Çaylar</a><a class="chip" href="#k-turk-kahvesi" data-target="k-turk-kahvesi">Türk Kahvesi</a><a class="chip" href="#k-sicak-icecekler" data-target="k-sicak-icecekler">Sıcak İçecekler</a><a class="chip" href="#k-soguk-icecekler" data-target="k-soguk-icecekler">Soğuk İçecekler</a><a class="chip" href="#k-nargile-klasik" data-target="k-nargile-klasik">Nargile · Klasik</a><a class="chip" href="#k-nargile-ozel" data-target="k-nargile-ozel">Nargile · Özel</a><a class="chip" href="#k-tost-atistirmalik" data-target="k-tost-atistirmalik">Tost &amp; Atıştırmalık</a><!--CHIPS:END--></div>
+      </nav>
+
+      <div class="wrap menu__body" id="menu-govde">
+        <!--MENU:START-->
+<section class="cat" id="k-caylar" data-cat="Çaylar" aria-labelledby="k-caylar-t"><h3 class="cat__title" id="k-caylar-t">Çaylar <span class="cat__count">7 ürün</span></h3><ul class="items" role="list"><li class="item has-photo" data-q="cay taze demlenmis, ince belli bardakta. caylar"><img class="item__photo" src="cay.webp" alt="Çay" loading="lazy" decoding="async" width="74" height="88"><div class="item__main"><div class="item__row"><h4 class="item__name">Çay</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">25<span class="tl"> ₺</span></span></div><p class="item__desc">Taze demlenmiş, ince belli bardakta.</p></div></li><li class="item" data-q="fincan cay buyuk fincanda, tavsan kani. caylar"><div class="item__main"><div class="item__row"><h4 class="item__name">Fincan Çay</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">45<span class="tl"> ₺</span></span></div><p class="item__desc">Büyük fincanda, tavşan kanı.</p></div></li><li class="item" data-q="semaver cay (2 kisilik) kozde demlenen semaverle, masaniza. caylar"><div class="item__main"><div class="item__row"><h4 class="item__name">Semaver Çay (2 kişilik)</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">200<span class="tl"> ₺</span></span></div><p class="item__desc">Közde demlenen semaverle, masanıza.</p></div></li><li class="item" data-q="kis cayi ihlamur, tarcin, karanfil ve portakal kabugu. caylar"><div class="item__main"><div class="item__row"><h4 class="item__name">Kış Çayı</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">90<span class="tl"> ₺</span></span></div><p class="item__desc">Ihlamur, tarçın, karanfil ve portakal kabuğu.</p></div></li><li class="item" data-q="ihlamur  caylar"><div class="item__main"><div class="item__row"><h4 class="item__name">Ihlamur</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">80<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="adacayi  caylar"><div class="item__main"><div class="item__row"><h4 class="item__name">Adaçayı</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">80<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="yesil cay  caylar"><div class="item__main"><div class="item__row"><h4 class="item__name">Yeşil Çay</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">80<span class="tl"> ₺</span></span></div></div></li></ul></section>
+<section class="cat" id="k-turk-kahvesi" data-cat="Türk Kahvesi" aria-labelledby="k-turk-kahvesi-t"><h3 class="cat__title" id="k-turk-kahvesi-t">Türk Kahvesi <span class="cat__count">6 ürün</span></h3><ul class="items" role="list"><li class="item has-photo" data-q="kozde turk kahvesi bir hatir meselesi: kum ve koz uzerinde, bakir cezvede agir agir piser. turk kahvesi"><img class="item__photo" src="koz-kahve.webp" alt="Közde Türk Kahvesi" loading="lazy" decoding="async" width="74" height="88"><div class="item__main"><div class="item__row"><h4 class="item__name">Közde Türk Kahvesi</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">130<span class="tl"> ₺</span></span></div><p class="item__desc">Bir hatır meselesi: kum ve köz üzerinde, bakır cezvede ağır ağır pişer.</p></div></li><li class="item" data-q="turk kahvesi bol kopuklu, yaninda lokumla. turk kahvesi"><div class="item__main"><div class="item__row"><h4 class="item__name">Türk Kahvesi</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">100<span class="tl"> ₺</span></span></div><p class="item__desc">Bol köpüklü, yanında lokumla.</p></div></li><li class="item" data-q="damla sakizli kahve  turk kahvesi"><div class="item__main"><div class="item__row"><h4 class="item__name">Damla Sakızlı Kahve</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">110<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="menengic kahvesi sutlu, kafeinsiz; yoresel bir lezzet. turk kahvesi"><div class="item__main"><div class="item__row"><h4 class="item__name">Menengiç Kahvesi</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">110<span class="tl"> ₺</span></span></div><p class="item__desc">Sütlü, kafeinsiz; yöresel bir lezzet.</p></div></li><li class="item" data-q="dibek kahvesi  turk kahvesi"><div class="item__main"><div class="item__row"><h4 class="item__name">Dibek Kahvesi</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">110<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="osmanli kahvesi  turk kahvesi"><div class="item__main"><div class="item__row"><h4 class="item__name">Osmanlı Kahvesi</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">110<span class="tl"> ₺</span></span></div></div></li></ul></section>
+<section class="cat" id="k-sicak-icecekler" data-cat="Sıcak İçecekler" aria-labelledby="k-sicak-icecekler-t"><h3 class="cat__title" id="k-sicak-icecekler-t">Sıcak İçecekler <span class="cat__count">4 ürün</span></h3><ul class="items" role="list"><li class="item" data-q="sahlep tarcinla, kis aksamlarina. sicak icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Sahlep</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">120<span class="tl"> ₺</span></span></div><p class="item__desc">Tarçınla, kış akşamlarına.</p></div></li><li class="item" data-q="sicak cikolata  sicak icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Sıcak Çikolata</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">130<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="nescafe  sicak icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Nescafé</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">90<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="sutlu nescafe  sicak icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Sütlü Nescafé</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">100<span class="tl"> ₺</span></span></div></div></li></ul></section>
+<section class="cat" id="k-soguk-icecekler" data-cat="Soğuk İçecekler" aria-labelledby="k-soguk-icecekler-t"><h3 class="cat__title" id="k-soguk-icecekler-t">Soğuk İçecekler <span class="cat__count">10 ürün</span></h3><ul class="items" role="list"><li class="item" data-q="ayran  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Ayran</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">50<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="kola  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Kola</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">70<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="fanta  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Fanta</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">70<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="sprite  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Sprite</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">70<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="ice tea seftali veya limon. soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Ice Tea</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">70<span class="tl"> ₺</span></span></div><p class="item__desc">Şeftali veya limon.</p></div></li><li class="item" data-q="salgam acili veya acisiz. soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Şalgam</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">50<span class="tl"> ₺</span></span></div><p class="item__desc">Acılı veya acısız.</p></div></li><li class="item" data-q="soda  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Soda</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">40<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="meyveli soda  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Meyveli Soda</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">50<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="limonata ev yapimi, taze nane ile. soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Limonata</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">100<span class="tl"> ₺</span></span></div><p class="item__desc">Ev yapımı, taze nane ile.</p></div></li><li class="item" data-q="su  soguk icecekler"><div class="item__main"><div class="item__row"><h4 class="item__name">Su</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">20<span class="tl"> ₺</span></span></div></div></li></ul></section>
+<section class="cat" id="k-nargile-klasik" data-cat="Nargile · Klasik" aria-labelledby="k-nargile-klasik-t"><h3 class="cat__title" id="k-nargile-klasik-t">Nargile · Klasik <span class="cat__count">6 ürün</span></h3><ul class="items" role="list"><li class="item" data-q="elma  nargile · klasik"><div class="item__main"><div class="item__row"><h4 class="item__name">Elma</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">350<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="cift elma  nargile · klasik"><div class="item__main"><div class="item__row"><h4 class="item__name">Çift Elma</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">350<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="nane  nargile · klasik"><div class="item__main"><div class="item__row"><h4 class="item__name">Nane</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">350<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="uzum-nane  nargile · klasik"><div class="item__main"><div class="item__row"><h4 class="item__name">Üzüm-Nane</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">350<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="karpuz-nane  nargile · klasik"><div class="item__main"><div class="item__row"><h4 class="item__name">Karpuz-Nane</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">350<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="seftali  nargile · klasik"><div class="item__main"><div class="item__row"><h4 class="item__name">Şeftali</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">350<span class="tl"> ₺</span></span></div></div></li></ul></section>
+<section class="cat" id="k-nargile-ozel" data-cat="Nargile · Özel" aria-labelledby="k-nargile-ozel-t"><h3 class="cat__title" id="k-nargile-ozel-t">Nargile · Özel <span class="cat__count">4 ürün</span></h3><ul class="items" role="list"><li class="item" data-q="love 66 kavun, karpuz, nar ve nane. nargile · ozel"><div class="item__main"><div class="item__row"><h4 class="item__name">Love 66</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">400<span class="tl"> ₺</span></span></div><p class="item__desc">Kavun, karpuz, nar ve nane.</p></div></li><li class="item" data-q="lady killer kavun, mango, cilek ve nane. nargile · ozel"><div class="item__main"><div class="item__row"><h4 class="item__name">Lady Killer</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">400<span class="tl"> ₺</span></span></div><p class="item__desc">Kavun, mango, çilek ve nane.</p></div></li><li class="item" data-q="yenikoy ozel ustamizin gunluk karisimi; garsonumuza sorun. nargile · ozel"><div class="item__main"><div class="item__row"><h4 class="item__name">Yeniköy Özel</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">450<span class="tl"> ₺</span></span></div><p class="item__desc">Ustamızın günlük karışımı; garsonumuza sorun.</p></div></li><li class="item" data-q="buzlu nane serinletici nane ve buz. nargile · ozel"><div class="item__main"><div class="item__row"><h4 class="item__name">Buzlu Nane</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">400<span class="tl"> ₺</span></span></div><p class="item__desc">Serinletici nane ve buz.</p></div></li></ul></section>
+<section class="cat" id="k-tost-atistirmalik" data-cat="Tost &amp; Atıştırmalık" aria-labelledby="k-tost-atistirmalik-t"><h3 class="cat__title" id="k-tost-atistirmalik-t">Tost &amp; Atıştırmalık <span class="cat__count">6 ürün</span></h3><ul class="items" role="list"><li class="item" data-q="kasarli tost bol kasarli, citir tost ekmeginde. tost &amp; atistirmalik"><div class="item__main"><div class="item__row"><h4 class="item__name">Kaşarlı Tost</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">150<span class="tl"> ₺</span></span></div><p class="item__desc">Bol kaşarlı, çıtır tost ekmeğinde.</p></div></li><li class="item" data-q="karisik tost sucuk ve kasar. tost &amp; atistirmalik"><div class="item__main"><div class="item__row"><h4 class="item__name">Karışık Tost</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">180<span class="tl"> ₺</span></span></div><p class="item__desc">Sucuk ve kaşar.</p></div></li><li class="item" data-q="kavurmali tost kendi kavurmamiz ve eriyen kasarla. tost &amp; atistirmalik"><div class="item__main"><div class="item__row"><h4 class="item__name">Kavurmalı Tost</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">240<span class="tl"> ₺</span></span></div><p class="item__desc">Kendi kavurmamız ve eriyen kaşarla.</p></div></li><li class="item" data-q="patates kizartmasi  tost &amp; atistirmalik"><div class="item__main"><div class="item__row"><h4 class="item__name">Patates Kızartması</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">150<span class="tl"> ₺</span></span></div></div></li><li class="item" data-q="cerez tabagi karisik kuruyemis. tost &amp; atistirmalik"><div class="item__main"><div class="item__row"><h4 class="item__name">Çerez Tabağı</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">150<span class="tl"> ₺</span></span></div><p class="item__desc">Karışık kuruyemiş.</p></div></li><li class="item" data-q="cekirdek  tost &amp; atistirmalik"><div class="item__main"><div class="item__row"><h4 class="item__name">Çekirdek</h4><span class="item__dots" aria-hidden="true"></span><span class="item__price">60<span class="tl"> ₺</span></span></div></div></li></ul></section>
+<p class="menu__empty" id="menu-bos" hidden>Aramanızla eşleşen bir lezzet bulamadık. Başka bir kelime deneyin.</p>
+<!--MENU:END-->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <svg class="footer__dome" viewBox="222 328 168 136" aria-hidden="true"><path d="M240 461V396C240 357 270 331 306 331S372 357 372 396V461Z"/></svg>
+      <p class="footer__name">Tarihi Yeniköy Kahvesi</p>
+      <p>Meram, Konya · Rezervasyon: 0547 007 34 42</p>
+      <p class="footer__note">Demo menü: ürün ve fiyatlar örnektir, işletme ile güncellenecektir.</p>
+      <p class="footer__links"><a href="#giris">Başa dön</a></p>
+      <p class="footer__credit">Developed by <a href="https://www.instagram.com/katanasoftware/" target="_blank" rel="noopener">Katana</a></p>
+      <p class="footer__copy">© 2026 Tarihi Yeniköy Kahvesi</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
