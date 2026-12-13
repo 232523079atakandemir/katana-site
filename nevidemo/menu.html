@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menü · Nev-i Lezzet</title>
+<meta name="description" content="Nev-i Lezzet menüsü ve güncel fiyatlar.">
+<meta name="theme-color" content="#0f0f0f">
+<style>
+@font-face{font-family:M;font-weight:400;font-display:swap;src:url(montserrat-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:M;font-weight:400;font-display:swap;src:url(montserrat-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}
+@font-face{font-family:M;font-weight:500;font-display:swap;src:url(montserrat-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:M;font-weight:500;font-display:swap;src:url(montserrat-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}
+@font-face{font-family:M;font-weight:600;font-display:swap;src:url(montserrat-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:M;font-weight:600;font-display:swap;src:url(montserrat-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}
+@font-face{font-family:M;font-weight:700;font-display:swap;src:url(montserrat-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:M;font-weight:700;font-display:swap;src:url(montserrat-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}
+@font-face{font-family:M;font-weight:800;font-display:swap;src:url(montserrat-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:M;font-weight:800;font-display:swap;src:url(montserrat-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}
+
+:root{--bg:#0f0f0f;--bg2:#171717;--card:#1c1c1c;--ink:#f4f1ec;--muted:#b2aca3;--red:#e3262d;--red2:#ff4a4f;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:M,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.logo b i{font-style:normal;color:var(--red)}
+.logo small{font-size:10px;letter-spacing:.32em;color:var(--red2);font-weight:600;margin-top:4px}
+.logo small span{color:var(--ink);opacity:.8}
+header.top{position:sticky;top:0;z-index:40;background:rgba(15,15,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+nav.mn{display:flex;gap:28px;font-size:14px;font-weight:600}
+nav.mn a{opacity:.85;transition:opacity .2s,color .2s}
+nav.mn a:hover{opacity:1;color:var(--red2)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.r{background:var(--red);color:#fff}
+.btn.r:hover{box-shadow:0 12px 26px -12px var(--red)}
+.btn.g{border:1.5px solid rgba(255,255,255,.35)}
+.btn.g:hover{background:#fff;color:#111}
+.k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--red2)}
+h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:3px}
+.mbar{display:none}
+@media (max-width:860px){nav.mn{display:none}}
+@media (max-width:620px){
+ header.top .btn{display:none}
+ footer{padding-bottom:96px}
+ .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:10px;right:10px;bottom:10px;z-index:60;background:#1c1c1c;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+ .mbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 0;font-size:12px;font-weight:700}
+ .mbar a.p{background:var(--red);color:#fff}
+}
+
+
+.mh{padding:36px 0 18px}
+.mh h1{font-size:clamp(38px,6vw,64px)}
+.mh p{color:var(--muted);margin-top:10px;max-width:56ch}
+.mh .back{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--muted);margin-bottom:18px}
+.tabs{position:sticky;top:74px;z-index:30;background:rgba(15,15,15,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:inherit;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+.tabs button:hover{border-color:var(--red)}
+.tabs button.on{background:var(--red);border-color:var(--red);color:#fff}
+.cat{display:none;padding:28px 0 60px}
+.cat.on{display:block}
+.cat h2{font-size:30px;margin-bottom:6px}
+.cat .n{color:var(--muted);font-size:14px;margin-bottom:12px}
+.items{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:0 44px}
+.items li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:18px 2px;border-bottom:1px dashed rgba(255,255,255,.16);font-size:17px;font-weight:600}
+.items li b{color:var(--red2);white-space:nowrap;font-size:17px}
+.mban{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:8px}
+.mban img{width:100%;height:220px;object-fit:cover;border-radius:18px}
+.note{color:var(--muted);font-size:13px;padding:0 0 70px}
+@media (max-width:700px){.items{grid-template-columns:1fr}.mban img{height:150px}}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="index.html"><b>Nev-<i>i</i> Lezzet</b><small>YENİ NESİL <span>LOKANTA</span></small></a>
+<nav class="mn"><a href="index.html">Ana sayfa</a><a href="index.html#videolar">Videolar</a><a href="index.html#iletisim">İletişim</a></nav>
+<a class="btn r" href="tel:+905316141666"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 0531 614 16 66</a></div></header>
+<div class="wrap mh">
+<a class="back" href="index.html">← Ana sayfa</a>
+<span class="k" style="display:block">QR Menü</span>
+<h1>Fiyatlarımız</h1>
+<p>Yemekler her sabah taze pişer; tezgahtan seçip hemen servis edilir. Pazar günleri kapalıyız.</p>
+</div>
+<div class="wrap mban"><img src="yemekler.webp" alt="Günün yemekleri"><img src="tabela.webp" alt="Nev-i Lezzet"></div>
+<div class="tabs"><div class="wrap"><button data-t="corba">Çorba & Pilav</button><button data-t="sebze">Sebze & Bakliyat</button><button data-t="tavuk">Tavuk</button><button data-t="kofte">Köfte & Kebap</button><button data-t="et">Et & Ciğer</button><button data-t="tatli">Salata & Tatlı</button></div></div>
+<main><section class="cat" id="corba"><div class="wrap"><h2>Çorba & Pilav</h2><p class="n">6 çeşit</p><ul class="items"><li><span>Mercimek & Ezogelin Çorbası</span><b>65 ₺</b></li><li><span>Tavuk Çorbası</span><b>75 ₺</b></li><li><span>Pirinç & Bulgur Pilavı</span><b>65 ₺</b></li><li><span>Makarna</span><b>85 ₺</b></li><li><span>Fırında Makarna</span><b>120 ₺</b></li><li><span>Mantı</span><b>120 ₺</b></li></ul></div></section><section class="cat" id="sebze"><div class="wrap"><h2>Sebze & Bakliyat</h2><p class="n">8 çeşit</p><ul class="items"><li><span>Kuru Fasulye & Nohut</span><b>95 ₺</b></li><li><span>Sebze Yemekleri</span><b>95 ₺</b></li><li><span>Zeytinyağlı Sebzeler</span><b>125 ₺</b></li><li><span>Yaprak Sarma</span><b>125 ₺</b></li><li><span>Mantar Sote</span><b>135 ₺</b></li><li><span>Yoğurtlama</span><b>125 ₺</b></li><li><span>Patlıcan Musakka</span><b>175 ₺</b></li><li><span>Karnıyarık</span><b>175 ₺</b></li></ul></div></section><section class="cat" id="tavuk"><div class="wrap"><h2>Tavuk</h2><p class="n">7 çeşit</p><ul class="items"><li><span>Tavuk Sote</span><b>100 ₺</b></li><li><span>Köri Soslu Tavuk</span><b>130 ₺</b></li><li><span>Fırında Kalçalı But</span><b>150 ₺</b></li><li><span>Tavuk Şinitzel</span><b>150 ₺</b></li><li><span>Tavuk Ciğer Sote</span><b>125 ₺</b></li><li><span>Tavuk Döner</span><b>125 ₺</b></li><li><span>Pilavüstü Tavuk Döner</span><b>170 ₺</b></li></ul></div></section><section class="cat" id="kofte"><div class="wrap"><h2>Köfte & Kebap</h2><p class="n">6 çeşit</p><ul class="items"><li><span>İzmir Köfte</span><b>195 ₺</b></li><li><span>Kuru Köfte</span><b>220 ₺</b></li><li><span>Kadınbudu Köfte</span><b>220 ₺</b></li><li><span>Kaşarlı Köfte</span><b>230 ₺</b></li><li><span>Kayseri Yağlama</span><b>230 ₺</b></li><li><span>Köfteli İslim Kebabı</span><b>250 ₺</b></li></ul></div></section><section class="cat" id="et"><div class="wrap"><h2>Et & Ciğer</h2><p class="n">6 çeşit</p><ul class="items"><li><span>Dana & Kuzu Ciğer Sote</span><b>250 ₺</b></li><li><span>Arnavut Ciğeri</span><b>250 ₺</b></li><li><span>Etli Yemekler</span><b>295 ₺</b></li><li><span>Et Sote</span><b>330 ₺</b></li><li><span>Dana & Kuzu Haşlama</span><b>350 ₺</b></li><li><span>Kavurma</span><b>390 ₺</b></li></ul></div></section><section class="cat" id="tatli"><div class="wrap"><h2>Salata & Tatlı</h2><p class="n">6 çeşit</p><ul class="items"><li><span>Çoban Salata</span><b>50 ₺</b></li><li><span>Yoğurt Cacık</span><b>60 ₺</b></li><li><span>Fırın Sütlaç</span><b>75 ₺</b></li><li><span>Kemalpaşa</span><b>75 ₺</b></li><li><span>Magnolia - Süpangle</span><b>95 ₺</b></li><li><span>Kabak Tatlısı</span><b>95 ₺</b></li></ul></div></section></main>
+<div class="wrap note">Fiyatlar işletmenin paylaştığı güncel menüden alınmıştır, değişiklik gösterebilir.</div>
+<footer><div class="wrap"><span>© Nev-i Lezzet · Şekerhane, Alanya</span><span><a href="https://instagram.com/nevilezzet07">@nevilezzet07</a> · Developed by <a href="https://katanasoftware.com.tr">Katana</a></span></div></footer>
+<div class="mbar"><a href="tel:+905316141666"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Ara</a><a class="p" href="menu.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 3l8 11"/><circle cx="16" cy="17" r="4" fill="currentColor"/></svg>Menü</a><a href="https://maps.app.goo.gl/j2xRdLNR9Zx747Yn6"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Yol tarifi</a></div>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var t=document.querySelector('.hrs li[data-d="'+((new Date().getDay()+6)%7)+'"]');if(t)t.classList.add('today');
+var tabs=document.querySelectorAll('.tabs button');if(tabs.length){function pick(id,sc){tabs.forEach(function(b){b.classList.toggle('on',b.dataset.t===id)});document.querySelectorAll('.cat').forEach(function(c){c.classList.toggle('on',c.id===id)});if(sc){var b=document.querySelector('.tabs button.on');b&&b.scrollIntoView({inline:'center',block:'nearest'})}}
+tabs.forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.t,true);history.replaceState(null,'','#'+b.dataset.t)})});var h=location.hash.slice(1);pick(document.getElementById(h)?h:tabs[0].dataset.t,false);}})();
+</script>
+</body></html>
