@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koncağ Kebap · Konya Meram cağ kebabı ve sınırsız düğün pilavı</title><meta name="description" content="Meram'da Koncağ Kebap: cağ kebabı, kişi başı 600₺ sınırsız Konya düğün pilavı ve organizasyonlar için cağ hizmeti."><meta name="theme-color" content="#0d0b09">
+<link rel="icon" href="logo.png"><style>@font-face{font-family:D;src:url(anton-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}@font-face{font-family:D;src:url(anton-latin-ext-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:S;src:url(inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}@font-face{font-family:S;src:url(inter-latin-ext-400-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:S;src:url(inter-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}@font-face{font-family:S;src:url(inter-latin-ext-500-normal.woff2) format('woff2');font-weight:500;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:S;src:url(inter-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+20BA,U+2122}@font-face{font-family:S;src:url(inter-latin-ext-600-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0100-024F,U+0259,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--bg:#0d0b09;--bg2:#15120e;--card:#1b1712;--ink:#f3ede2;--mute:#a99f8f;--y:#f6c400;--line:rgba(243,237,226,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 S,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.k{font:600 12px/1 S;letter-spacing:.22em;text-transform:uppercase;color:var(--y)}
+h1,h2,h3{font-family:D,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:.95;text-transform:uppercase}
+h2{font-size:clamp(44px,6vw,84px)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;background:var(--y);color:#111;font:600 15px S;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:#fff}
+.btn:active{transform:translateY(0)}
+.btn.o{background:transparent;color:var(--ink);border:1px solid rgba(243,237,226,.35)}
+.btn.o:hover{background:var(--ink);color:#111}
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
+header.s{background:rgba(13,11,9,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo img{height:44px;width:auto}
+nav{display:flex;gap:30px;font:500 14px S;color:#d8d0c3}
+nav a{position:relative}
+nav a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover:after,nav a.on:after{transform:scaleX(1)}
+.hcall{display:inline-flex;align-items:center;gap:8px;font:600 14px S;border:1px solid var(--line);padding:10px 16px;border-radius:999px;transition:border-color .25s}
+.hcall:hover{border-color:var(--y)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+.ph{overflow:hidden;background:var(--card)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+a:hover .ph img,.ph:hover img{transform:scale(1.03)}
+footer{border-top:1px solid var(--line);padding:30px 0 34px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{border-bottom:1px solid transparent}
+footer a:hover{border-color:var(--mute)}
+.mbar{display:none}
+@media(max-width:860px){
+ nav,.hcall{display:none}
+ header .wrap{height:66px}.logo img{height:36px}
+ .mbar{display:grid;grid-template-columns:1fr 1.2fr 1fr;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;background:rgba(24,20,15,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+ .mbar a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:11px 0;font:600 12px S}
+ .mbar a.y{background:var(--y);color:#111}
+ footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 60px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 70% 48%,rgba(246,140,0,.18),transparent 70%)}
+.hero .big{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 clamp(220px,40vw,640px)/.8 D;color:rgba(246,196,0,.09);letter-spacing:.01em;white-space:nowrap;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(54px,6.4vw,96px)}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero p{margin:22px 0 30px;max-width:44ch;color:#cfc6b7;font-size:17px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .facts{display:flex;gap:34px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.hero .facts b{display:block;font:400 30px/1 D;color:var(--ink);margin-bottom:6px}
+.hero .facts b span{color:var(--y)}
+.hph{position:relative;height:min(680px,76svh)}
+.hph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask:radial-gradient(70% 70% at 50% 50%,#000 55%,transparent 100%);mask:radial-gradient(70% 70% at 50% 50%,#000 55%,transparent 100%);animation:hz 1.6s ease both}
+@keyframes hz{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+section{padding:120px 0}
+.hd2{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:54px}
+.hd2 p{max-width:42ch;color:var(--mute)}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sg{position:relative;display:block;border-radius:22px;overflow:hidden;background:var(--card);min-height:560px}
+.sg .ph{position:absolute;inset:0}
+.sg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(10,8,6,.92) 92%)}
+.sg .tx{position:absolute;left:34px;right:34px;bottom:30px;z-index:2}
+.sg h3{font-size:clamp(40px,4vw,58px)}
+.sg p{color:#d6cdbe;margin:10px 0 18px;max-width:40ch}
+.pr{display:flex;gap:10px;flex-wrap:wrap}
+.pr span{font:600 14px S;border:1px solid rgba(246,196,0,.5);color:var(--y);padding:8px 14px;border-radius:999px}
+.pr span b{color:var(--ink);font-weight:600;margin-right:6px}
+.dm{background:var(--bg2)}
+.dm .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.dm .phs{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.dm .phs .ph{border-radius:18px}
+.dm .phs .ph:first-child{grid-row:span 2}
+.dm ol{list-style:none;margin:30px 0 34px;border-top:1px solid var(--line)}
+.dm li{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font:500 17px S}
+.dm li span{font:400 26px/1 D;color:var(--y);width:46px}
+.dm li b{flex:1;font-weight:500}
+.dm .price{display:flex;align-items:baseline;gap:14px;margin-top:16px}
+.dm .price b{font:400 76px/1 D;color:var(--y)}
+.fire{position:relative;padding:0;min-height:92svh;display:flex;align-items:center;overflow:hidden}
+.fire .bgp{position:absolute;inset:0}
+.fire .bgp img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.fire:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--bg) 30%,rgba(13,11,9,.4) 75%,rgba(13,11,9,.75))}
+.fire .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:110px 0}
+.fire h2{margin:18px 0 22px}
+.fire p{color:#d2c9ba;max-width:46ch}
+.fire .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fire .duo .ph{height:420px;border-radius:18px}
+.fire .duo .ph:last-child{margin-top:60px}
+.cs .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.cs .ph{border-radius:18px;height:360px}
+.cs .a{grid-column:span 7}.cs .b{grid-column:span 5}
+.cs .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.cs .tags span{font:500 14px S;border:1px solid var(--line);padding:9px 16px;border-radius:999px;color:#d8d0c3}
+.vs{background:var(--bg2)}
+.vs .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.vs .phs{display:grid;gap:14px}
+.vs .ph{border-radius:18px;height:300px}
+.info{margin:30px 0 34px;border-top:1px solid var(--line)}
+.info div{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid var(--line)}
+.info span{width:120px;flex:none;color:var(--mute);font-size:14px}
+.info b{font-weight:500}
+@media(max-width:860px){
+ section{padding:84px 0}
+ .hero{padding:96px 0 40px}
+ .hero .wrap,.sig,.dm .grid,.fire .wrap,.vs .grid{grid-template-columns:1fr}
+ .hero .big{top:24%;font-size:62vw}
+ .hph{height:380px;order:-1;margin-bottom:-10px}
+ .hero .facts{gap:20px}.hero .facts b{font-size:24px}
+ .hd2{flex-direction:column;align-items:start;gap:16px;margin-bottom:34px}
+ .sg{min-height:460px}.sg .tx{left:22px;right:22px;bottom:22px}
+ .dm .phs{grid-template-rows:200px 200px}
+ .fire .duo .ph{height:280px}.fire .duo .ph:last-child{margin-top:30px}
+ .cs .a,.cs .b{grid-column:span 12}.cs .ph{height:260px}
+ .vs .ph{height:240px}
+ .info span{width:96px}
+}
+</style></head><body><header id="hd"><div class="wrap"><a class="logo" href="index.html" aria-label="Koncağ Kebap"><img src="logo.png" alt="Koncağ Kebap"></a>
+<nav><a href="index.html#lezzetler">Lezzetler</a><a href="menu.html">Menü</a><a href="index.html#cag-hizmeti">Cağ Hizmeti</a><a href="index.html#iletisim">İletişim</a></nav><a class="hcall" href="tel:+905437350771"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 0543 735 07 71</a></div></header>
+<main>
+<section class="hero"><div class="big" aria-hidden="true">CAĞ</div>
+<div class="wrap">
+<div>
+<span class="k">Koncağ Kebap · Meram, Konya</span>
+<h1 style="margin-top:18px">Cağ kebabı ve <em>sınırsız</em> düğün pilavı</h1>
+<p>Ateşin karşısında pişen cağ kebabı ve kazandan sofranıza Konya düğün pilavı. Abdurreşit Caddesi'ndeki salonumuzda sizi bekliyoruz.</p>
+<div class="acts"><a class="btn" href="menu.html">Menüyü görün <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn o" href="tel:+905437350771"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Hemen arayın</a></div>
+<div class="facts"><div><b>600<span>₺</span></b>Sınırsız düğün pilavı, kişi başı</div><div><b>250<span>₺</span></b>Bir şiş cağ kebabı</div><div><b>Meram</b>Abdurreşit Cad. 219/F</div></div>
+</div>
+<div class="hph"><img src="cag-dilim.webp" alt="Koncağ Kebap cağ kebabı" fetchpriority="high"></div>
+</div></section>
+
+<section id="lezzetler"><div class="wrap">
+<div class="hd2 rv"><div><span class="k">İki imza lezzet</span><h2 style="margin-top:16px">Neden Koncağ?</h2></div><p>Mutfağımızda iki şeye odaklanıyoruz: şişten kesilen cağ kebabı ve doyana kadar tazelenen düğün pilavı.</p></div>
+<div class="sig">
+<a class="sg rv" href="menu.html#cag"><div class="ph"><img src="cag-fest.webp" alt="Cağ kebabı ocakta" loading="lazy"></div><div class="tx"><span class="k">Cağ Kebabı</span><h3 style="margin-top:10px">Şişten tabağa</h3><p>Salata, yoğurt, soğan piyazı ve tatlı ikramıyla servis edilir.</p><div class="pr"><span><b>1 şiş</b>250₺</span><span><b>Porsiyon (2 şiş)</b>500₺</span></div></div></a>
+<a class="sg rv" href="menu.html#dugun"><div class="ph"><img src="pilav.webp" alt="Konya düğün pilavı" loading="lazy"></div><div class="tx"><span class="k">Konya Düğün Pilavı</span><h3 style="margin-top:10px">Siz dur diyene kadar</h3><p>Yayla çorbasından irmik helvasına eksiksiz düğün menüsü, sınırsız.</p><div class="pr"><span><b>Kişi başı</b>600₺</span></div></div></a>
+</div></div></section>
+
+<section class="dm"><div class="wrap grid">
+<div class="phs rv"><div class="ph"><img src="pilav-servis.webp" alt="Kavurmalı pilav servisi" loading="lazy"></div><div class="ph"><img src="corba.webp" alt="Yayla çorbası" loading="lazy"></div><div class="ph"><img src="bamya.webp" alt="Kavurmalı pilav ve bamya" loading="lazy"></div></div>
+<div class="rv"><span class="k">Düğün Menüsü</span><h2 style="margin-top:16px">Konya'nın düğün sofrası</h2>
+<ol><li><span>01</span><b>Yayla çorbası</b></li><li><span>02</span><b>Bamya</b></li><li><span>03</span><b>Zerde</b></li><li><span>04</span><b>Kavurmalı pilav</b></li><li><span>05</span><b>İrmik helvası</b></li></ol>
+<div class="price"><b>600₺</b><span style="color:var(--mute)">kişi başı · sınırsız</span></div>
+<div class="acts" style="margin-top:26px"><a class="btn" href="menu.html">Tüm menü <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+</div></section>
+
+<section class="fire"><div class="bgp"><img src="ates.webp" alt="" loading="lazy"></div>
+<div class="wrap">
+<div class="rv"><span class="k">Ocaktan</span><h2>Ateşin karşısında, sabırla</h2><p>Cağ kebabı yatay şişte, ateşin karşısında döne döne pişer. Pişen dış katman ince ince kesilip küçük şişlere dizilir ve sıcak sıcak sofranıza gelir.</p></div>
+<div class="duo rv"><div class="ph"><img src="sis.webp" alt="Şişte cağ kebabı" loading="lazy"></div><div class="ph"><img src="sis2.webp" alt="Koncağ Kebap ustası" loading="lazy"></div></div>
+</div></section>
+
+<section class="cs" id="cag-hizmeti"><div class="wrap">
+<div class="hd2 rv"><div><span class="k">Cağ hizmeti</span><h2 style="margin-top:16px">Yerinize geliyoruz</h2></div><p>Festival, konser ve toplu organizasyonlarda cağ ocağımızı kuruyor, misafirlerinize yerinde servis yapıyoruz. Konya Gastro Fest'te de buradaydık.</p></div>
+<div class="grid"><div class="ph a rv"><img src="sofra.webp" alt="Toplu organizasyonda Koncağ sofrası" loading="lazy"></div><div class="ph b rv"><img src="cag-ocak.webp" alt="Konya Gastro Fest'te cağ kebabı" loading="lazy"></div></div>
+<div class="tags rv"><span>Festival</span><span>Konser</span><span>Toplu organizasyon</span><span>Şantiye ve iş yeri yemeği</span></div>
+<div class="acts rv" style="margin-top:30px"><a class="btn" href="https://wa.me/905437350771?text=Merhaba%20Konca%C4%9F%20Kebap%2C%20bilgi%20almak%20istiyorum."><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg> Organizasyon için yazın</a></div>
+</div></section>
+
+<section class="vs" id="iletisim"><div class="wrap grid">
+<div class="rv"><span class="k">Ziyaret</span><h2 style="margin-top:16px">Meram'da sofranız hazır</h2>
+<div class="info"><div><span>Adres</span><b>Alpaslan Mah., Abdurreşit Cad. No: 219/F, Meram / Konya</b></div><div><span>Telefon</span><b><a href="tel:+905437350771">0543 735 07 71</a></b></div><div><span>Saatler</span><b>09:00 – 21:00</b></div><div><span>Paket</span><b>Gel-al ve toplu sipariş için arayın</b></div></div>
+<div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Konca%C4%9F+Kebap+Abdurre%C5%9Fit+Cd+219F+Meram+Konya"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Yol tarifi alın</a><a class="btn o" href="https://wa.me/905437350771?text=Merhaba%20Konca%C4%9F%20Kebap%2C%20bilgi%20almak%20istiyorum."><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg> WhatsApp</a></div></div>
+<div class="phs rv"><div class="ph"><img src="dukkan.webp" alt="Koncağ Kebap dış cephe" loading="lazy"></div><div class="ph"><img src="salon.webp" alt="Koncağ Kebap salonu" loading="lazy"></div></div>
+</div></section>
+</main><footer><div class="wrap"><span>© Koncağ Kebap · Meram, Konya</span><span><a href="https://instagram.com/koncagkebap">Instagram</a> · Developed by <a href="https://instagram.com/atakanndemir29">Katana</a></span></div></footer>
+<div class="mbar"><a href="tel:+905437350771"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Ara</a><a class="y" href="menu.html"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Menü</a><a href="https://www.google.com/maps/search/?api=1&query=Konca%C4%9F+Kebap+Abdurre%C5%9Fit+Cd+219F+Meram+Konya"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Yol tarifi</a></div>
+<script>
+var h=document.getElementById('hd');function sc(){h.classList.toggle('s',scrollY>30)}sc();addEventListener('scroll',sc,{passive:true});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script></body></html>
