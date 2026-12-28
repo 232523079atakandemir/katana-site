@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Yönetim · Konfor Gayrimenkul</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="İlan yönetim paneli.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15130f">
+<meta property="og:title" content="Yönetim · Konfor Gayrimenkul"><meta property="og:description" content="İlan yönetim paneli."><meta property="og:image" content="https://katanasoftware.com.tr/konfordemo/og.jpg"><meta property="og:url" content="https://katanasoftware.com.tr/konfordemo/admin.html">
+<link rel="icon" href="mark.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-s="admin">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="top"><div class="w"><a class="logo" href="index.html"><img src="mark.webp" width="352" height="335" alt=""><img src="ad.webp" width="578" height="169" alt="Konfor Gayrimenkul"></a><nav id="menu" aria-label="Ana menü"><a href="ilanlar.html">İlanlar</a><a href="ilanlar.html#durum=Kiralık">Kiralık</a><a href="index.html#mulkunuz">Mülkünüzü satalım</a><a href="index.html#iletisim">İletişim</a></nav><a class="btn" href="tel:+905443499991">0544 349 99 91</a><button class="mb" aria-expanded="false" aria-controls="menu">Menü</button></div></header>
+<main id="icerik">
+<div class="w"><form class="gr" id="giris" hidden><h1>Yönetim girişi</h1><p class="not">Demo girişi: kullanıcı adı <b>konfor</b>, şifre <b>demo42</b></p><label for="ku">Kullanıcı adı<input id="ku" autocomplete="username"></label><label for="si">Şifre<input id="si" type="password" autocomplete="current-password"></label><p class="hata" id="gh" role="alert" hidden>Kullanıcı adı ya da şifre yanlış.</p><button class="btn">Giriş yapın</button></form>
+<div id="panel" hidden><div class="pb"><div><h1>İlanlarım</h1><p id="ozet"></p></div><input id="aq" type="search" aria-label="İlanlarda ara" placeholder="İlanlarda ara"><button class="btn" id="yeniilan">Yeni ilan ekle</button></div>
+<form id="form" hidden novalidate><h2 id="fb"></h2>
+<div class="s6" id="yukle"><label for="dosya"><input id="dosya" type="file" accept="image/*" multiple><span class="btn kr">Fotoğraf seçin</span></label><small>Birden fazla seçebilir ya da buraya sürükleyebilirsiniz. İlk fotoğraf kapak olur.</small><ul id="fotolar"></ul></div>
+<label class="s2" for="durum">İşlem<select id="durum" name="durum"><option>Satılık</option><option>Kiralık</option></select></label><label class="s2" for="tur">Tür<select id="tur" name="tur"><option>Daire</option><option>Villa</option><option>Müstakil ev</option><option>Ofis</option><option>Dükkân</option><option>Arsa</option><option>Tarla</option><option>Fabrika</option></select></label><label class="s2" for="oda">Oda sayısı<input id="oda" name="oda" placeholder="3+1"></label>
+<label class="s6" for="baslik">Başlık<input id="baslik" name="baslik" maxlength="90" placeholder="Yazır'da güney cephe 3+1"></label>
+<label class="s2" for="ilce">İlçe<select id="ilce" name="ilce"><option value="">Seçilmedi</option><option>Selçuklu</option><option>Meram</option><option>Karatay</option><option>Akşehir</option><option>Beyşehir</option><option>Cihanbeyli</option><option>Çumra</option><option>Ereğli</option><option>Ilgın</option><option>Karapınar</option><option>Kulu</option><option>Seydişehir</option></select></label><label class="s4" for="mahalle">Mahalle ya da semt<input id="mahalle" name="mahalle"></label>
+<label class="s2" for="fiyat">Fiyat (TL)<input id="fiyat" name="fiyat" type="number" min="0" inputmode="numeric"><small id="fo"></small></label><label class="s2" for="net">Net alan (m²)<input id="net" name="net" type="number" min="0" inputmode="numeric"></label><label class="s2" for="brut">Brüt alan (m²)<input id="brut" name="brut" type="number" min="0" inputmode="numeric"></label>
+<label class="s6" for="aciklama">Açıklama<textarea id="aciklama" name="aciklama" rows="4"></textarea></label>
+<label class="s3" for="kunye">Bilgiler <small>Her satıra bir tane, "Kat: 3/5" gibi</small><textarea id="kunye" name="kunye" rows="5" placeholder="Kat: 3/5&#10;Isıtma: Doğal gaz&#10;Tapu: Kat mülkiyetli"></textarea></label><label class="s3" for="ozellik">Özellikler <small>Her satıra bir tane</small><textarea id="ozellik" name="ozellik" rows="5" placeholder="Cam balkon&#10;Krediye uygun"></textarea></label>
+<label class="s6" for="video">Instagram video bağlantısı <small>İsteğe bağlı</small><input id="video" name="video" type="url" placeholder="https://www.instagram.com/reel/..."></label>
+<p class="hata s6" id="hata" role="alert" hidden></p><div class="fa s6"><button class="btn" id="kaydet">Kaydet ve yayınla</button><button type="button" class="btn ln" id="vazgec">Vazgeç</button></div></form>
+<ul id="liste"></ul><div class="ads"><span>Demo sürüm: girdikleriniz yalnızca bu tarayıcıda görünür.</span><button class="dz" id="sifirla">Demoyu ilk haline döndür</button><button class="dz" id="cikis">Çıkış</button></div></div></div><p id="bildir" role="status" hidden></p>
+</main>
+<footer><div class="w"><a class="logo" href="index.html"><img src="mark.webp" width="352" height="335" alt=""><img src="ad.webp" width="578" height="169" alt="Konfor Gayrimenkul"></a><nav aria-label="Alt menü"><a href="ilanlar.html">İlanlar</a><a href="ilanlar.html#durum=Kiralık">Kiralık</a><a href="index.html#mulkunuz">Mülkünüzü satalım</a><a href="index.html#iletisim">İletişim</a><a href="https://www.instagram.com/konforgayrimenkul42/" target="_blank" rel="noopener">Instagram</a><a href="admin.html">Yönetim girişi</a></nav>
+<p><span>Yetki Belge No: 4201305</span><span>Yazır, Şafak Cd. No: 18/A, Selçuklu, Konya</span><a href="https://katanasoftware.com.tr" target="_blank" rel="noopener">Developed by Katana</a></p></div></footer>
+<script src="depo.js"></script><script src="ortak.js"></script><script src="admin.js"></script>
+</body>
+</html>
